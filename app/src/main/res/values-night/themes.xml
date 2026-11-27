@@ -1,0 +1,7 @@
+<resources>
+    <color name="fondo">#171916</color>
+
+    <style name="Theme.Copiloto" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+</resources>
